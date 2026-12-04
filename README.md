@@ -5,7 +5,7 @@
 
 ## The Problem
 
-A lot of people make passwords from their own info, like their name, birth year or favorite team. A password like `Alex2004!` looks strong because it has a capital, numbers and a symbol, but it's easy to guess if someone knows a little about you.
+A lot of people make passwords from their own info, like their name, birth year or favorite team. A password like `Kuzy2004!` looks strong because it has a capital, numbers and a symbol, but it's easy to guess if someone knows a little about you.
 
 I picked this because I'm a cybersecurity student and a hockey player, so a lot of my info (name, team, number) is already public.
 
@@ -15,7 +15,7 @@ First it asks you a few questions about yourself. Then you type a password, and 
 
 1. **Length**: at least 15 characters, or 8 if you use MFA
 2. **Common**: it can't be a common password like `password` or `qwerty`
-3. **Personal**: it can't have your personal info in it, even if you swap letters like `@l3x` for `alex`
+3. **Personal**: it can't have your personal info in it, even if you swap letters for symbols, like `@` for `a`
 
 If it passes all 3, the password is **STRONG**. If not, it's **WEAK** and you get a tip.
 
@@ -36,7 +36,7 @@ python password_checker.py
 Answer a few questions. Press Enter to skip one.
 Nothing you type is saved.
 
-First name: Alex
+First name: Kuzy
 Last name: Smith
 Birth year: 2004
 Favorite team: Pumas
@@ -48,7 +48,7 @@ Type a password to check (it stays hidden):
 
 [PASS] Length: 9 characters
 [PASS] Common: not a common password
-[FAIL] Personal: contains your info: Alex, 2004
+[FAIL] Personal: contains your info: Kuzy, 2004
 
 Result: WEAK password (2/3)
 Tip: try a long passphrase like 'copper lamp river jacket'
